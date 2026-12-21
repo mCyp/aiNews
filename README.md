@@ -92,6 +92,7 @@ AI 资讯自动归档仓库。每天 / 每周自动从公开数据源拉取、�
 
 每周 Coding AI 周榜 Top 10。来源：[star-history.com](https://www.star-history.com) Coding AI Leaderboard + GitHub API。
 
+- [2026-12-21 - W52 (2026-12-21 ~ 2026-12-27)](docs/weekly-coding-ai-2026-12-21.md)
 - [2026-12-14 - W51 (2026-12-14 ~ 2026-12-20)](docs/weekly-coding-ai-2026-12-14.md)
 - [2026-12-07 - W50 (2026-12-07 ~ 2026-12-13)](docs/weekly-coding-ai-2026-12-07.md)
 - [2026-12-01 - W49 (2026-11-30 ~ 2026-12-06)](docs/weekly-coding-ai-2026-12-01.md)
